@@ -2,10 +2,6 @@
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
 	branch = HEAD
-[submodule "augsynth"]
-	path = augsynth
-	url = https://github.com/ebenmichael/augsynth
-	registered = false
 [submodule "optic"]
 	path = optic
 	url = https://github.com/randcorporation/optic
